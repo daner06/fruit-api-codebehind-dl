@@ -1,5 +1,5 @@
 
-![Fruit App](images/fruit_app.png)
+![Fruit App](fruit_app.png)
 
 ## Summary
 
